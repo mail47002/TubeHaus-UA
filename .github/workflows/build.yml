@@ -33,7 +33,7 @@ jobs:
 
       - name: Build APK
         working-directory: source
-        run: bash gradlew --no-daemon :android:assembleDebug -Parm64=true
+        run: bash gradlew --no-daemon --refresh-dependencies --info :android:assembleDebug -Parm64=true
 
       - uses: actions/upload-artifact@v4
         with:
